@@ -1,0 +1,3 @@
+- insert:
+    - id: composer-capture
+      name: '@liuaaaddxiaoer/dsh-composer-capture'

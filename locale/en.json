@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer screenshot",
+    "description": "While Harness is running on your Mac, press global ⌘⇧S in any foreground app to directly select a region, without switching back to Harness. Or click Screenshot in the composer to choose and confirm a region or window. The same PNG is copied to the clipboard and attached to the current draft. Regular sessions stage the attachment in Harness. You decide when to send the chat message. Press Esc to cancel."
+  }
+}
